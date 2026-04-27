@@ -19,7 +19,7 @@
     "@qdrant/js-client-rest": "^1.13.0",
     "chromadb": "^2.4.6",
     "langchain": "^0.3.27",
-    "next": "15.3.8",
+    "next": "15.5.15",
     "openai": "^4.102.0",
     "prisma": "^6.8.2",
     "react": "^19.1.4",
